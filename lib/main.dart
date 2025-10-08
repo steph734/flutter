@@ -4,9 +4,18 @@ import 'package:foodtracker_firebase/Loginform/getstarted.dart';
 import 'package:foodtracker_firebase/firebase_options.dart';
 import 'package:foodtracker_firebase/model/LocationDataScript.dart';
 import 'package:foodtracker_firebase/model/firebase_collection_initializer.dart';
+import 'package:cloudinary_flutter/cloudinary_context.dart';
+import 'package:cloudinary_url_gen/cloudinary.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
+
+  // ✅ Initialize Cloudinary
+  CloudinaryContext.cloudinary = Cloudinary.fromCloudName(
+    cloudName: "dtxysmy52",
+  );
+
+  // ✅ Initialize Firebase
   await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
 
   print('🚀 Starting Firebase initialization...');

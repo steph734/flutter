@@ -70,11 +70,10 @@ class _TrendingsState extends State<NavTrendingPage> {
     showModalBottomSheet(
       context: context,
       isScrollControlled: true,
-      backgroundColor: Colors.transparent,
       builder: (context) => PostModal(
         postController: postController,
-        currentUserId: currentUserId!, // ✅ PASS USER ID
-        currentUserName: currentUserName!, // ✅ PASS USERNAME
+        currentUserId: currentUserId!,
+        currentUserName: currentUserName!,
       ),
     ).then((_) {
       setState(() {});

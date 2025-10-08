@@ -1,13 +1,13 @@
 {
   "project_info": {
-    "project_number": "413421746127",
-    "project_id": "foodtracktester",
-    "storage_bucket": "foodtracktester.firebasestorage.app"
+    "project_number": "703705245597",
+    "project_id": "flutterfinal-79a11",
+    "storage_bucket": "flutterfinal-79a11.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:413421746127:android:b5cf56e1afc503db0e44ba",
+        "mobilesdk_app_id": "1:703705245597:android:0395a8c398ac5299e23174",
         "android_client_info": {
           "package_name": "com.example.foodtracker_firebase"
         }
@@ -15,7 +15,7 @@
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyB6KBMdU3dr0BUKnJYUU6pwtvvjoGvGqTI"
+          "current_key": "AIzaSyBHCCQsZyvU1KuNVtCJv4P204RIVzM-i84"
         }
       ],
       "services": {

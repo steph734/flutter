@@ -41,49 +41,49 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyAsVWoRgPwiPBXSDPeIgwalbI1JJxfSKi8',
-    appId: '1:413421746127:web:a08890a59eec0f8f0e44ba',
-    messagingSenderId: '413421746127',
-    projectId: 'foodtracktester',
-    authDomain: 'foodtracktester.firebaseapp.com',
-    storageBucket: 'foodtracktester.firebasestorage.app',
-    measurementId: 'G-PDH6X062ST',
+    apiKey: 'AIzaSyBD1wS7pX6ir_sII0gI6XiCyynkLUEIX8Q',
+    appId: '1:703705245597:web:16e8e25c4cf3d032e23174',
+    messagingSenderId: '703705245597',
+    projectId: 'flutterfinal-79a11',
+    authDomain: 'flutterfinal-79a11.firebaseapp.com',
+    storageBucket: 'flutterfinal-79a11.firebasestorage.app',
+    measurementId: 'G-BKDHF2H980',
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyB6KBMdU3dr0BUKnJYUU6pwtvvjoGvGqTI',
-    appId: '1:413421746127:android:b5cf56e1afc503db0e44ba',
-    messagingSenderId: '413421746127',
-    projectId: 'foodtracktester',
-    storageBucket: 'foodtracktester.firebasestorage.app',
+    apiKey: 'AIzaSyBHCCQsZyvU1KuNVtCJv4P204RIVzM-i84',
+    appId: '1:703705245597:android:0395a8c398ac5299e23174',
+    messagingSenderId: '703705245597',
+    projectId: 'flutterfinal-79a11',
+    storageBucket: 'flutterfinal-79a11.firebasestorage.app',
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyDfMoQyI3rlmAnSE2MbUPDmwhrhwcgMl5I',
-    appId: '1:413421746127:ios:77d0c1dfcfcebbbf0e44ba',
-    messagingSenderId: '413421746127',
-    projectId: 'foodtracktester',
-    storageBucket: 'foodtracktester.firebasestorage.app',
+    apiKey: 'AIzaSyCmQId9ykURmyMLUi2jPNwquXVYg8aExOU',
+    appId: '1:703705245597:ios:fe95473203125f79e23174',
+    messagingSenderId: '703705245597',
+    projectId: 'flutterfinal-79a11',
+    storageBucket: 'flutterfinal-79a11.firebasestorage.app',
     iosBundleId: 'com.example.foodtrackerFirebase',
   );
 
   static const FirebaseOptions macos = FirebaseOptions(
-    apiKey: 'AIzaSyDfMoQyI3rlmAnSE2MbUPDmwhrhwcgMl5I',
-    appId: '1:413421746127:ios:77d0c1dfcfcebbbf0e44ba',
-    messagingSenderId: '413421746127',
-    projectId: 'foodtracktester',
-    storageBucket: 'foodtracktester.firebasestorage.app',
+    apiKey: 'AIzaSyCmQId9ykURmyMLUi2jPNwquXVYg8aExOU',
+    appId: '1:703705245597:ios:fe95473203125f79e23174',
+    messagingSenderId: '703705245597',
+    projectId: 'flutterfinal-79a11',
+    storageBucket: 'flutterfinal-79a11.firebasestorage.app',
     iosBundleId: 'com.example.foodtrackerFirebase',
   );
 
   static const FirebaseOptions windows = FirebaseOptions(
-    apiKey: 'AIzaSyAsVWoRgPwiPBXSDPeIgwalbI1JJxfSKi8',
-    appId: '1:413421746127:web:43dc0e39e2a84f4a0e44ba',
-    messagingSenderId: '413421746127',
-    projectId: 'foodtracktester',
-    authDomain: 'foodtracktester.firebaseapp.com',
-    storageBucket: 'foodtracktester.firebasestorage.app',
-    measurementId: 'G-KZ6Z27RME4',
+    apiKey: 'AIzaSyBD1wS7pX6ir_sII0gI6XiCyynkLUEIX8Q',
+    appId: '1:703705245597:web:770d68d318a49c23e23174',
+    messagingSenderId: '703705245597',
+    projectId: 'flutterfinal-79a11',
+    authDomain: 'flutterfinal-79a11.firebaseapp.com',
+    storageBucket: 'flutterfinal-79a11.firebasestorage.app',
+    measurementId: 'G-GH89TH0T82',
   );
 
 }
